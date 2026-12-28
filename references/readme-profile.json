@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 318｜Lived-In Mark: keeps the photo and distils the everyday mood of its subject into one small cosy picture-book identity mark — a clear, rounded, simple outline that may combine a person's pose, a plant, a pet's features, a building outline or a household object, drawn with soft naive linework and a few warm flat colour blocks, slightly clumsy and handmade. Soft gouache, coloured-pencil texture and paper grain; a fresh, gentle lifestyle palette of warm cream, light beige, plant green, mist blue, dusty pink, soft coral and apricot; small in clean whitespace, with a short word or symbol in a small rounded, slightly irregular type like a lifestyle-magazine note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-318 or asks for a cosy lifestyle emblem, picture-book identity mark or warm hand-drawn life symbol from a photo.",
-  "short_description": "生活印记：把照片里的人、宠物、植物或物件收成一个圆润手绘、清新温暖的生活小标志",
+  "short_description": "彩铅小风景·粗纸平涂·面包房纸袋：把照片里的人、宠物、植物或物件收成一个圆润手绘、清新温暖的生活小标志",
   "zh-CN": {
-    "name": "生活印记",
+    "name": "彩铅小风景·粗纸平涂·面包房纸袋",
+    "old_name": "生活印记",
+    "open": "整片风景像一枚生活小牌的手绘商标。画面缩成毛茸茸的一团，底下再缀上短句和小图标。",
+    "points": [
+      {
+        "title": "黑白林里添出新绿",
+        "text": "白桦林那张，原图是黑白的，树脚却添了橄榄绿的草，右上角还多了一只小鸟。底下横线旁又点了一枚绿芽，隔着字跟草对上，正好接住那句「也有生长」。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "弯桥领着目光往右上走",
+        "text": "跨海弯桥那张，山、海、桥和树挤在一团，看着却不乱。浅米色的桥身最亮，弯道上还点着青蓝小车。目光先落在小车上，再顺着桥面的弧线往右上滑，一路滑到两只飞鸟那里。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「手绘误差」，管的就是不把线拉直、也不把色块切齐。写的时候先把实景缩成无框的小图形，再补上这个词和「彩铅纸纹」，边缘就毛茸茸的了。",
+    "trick_prompt": "暖米白粗纹纸底，将实景提炼为居中无框手绘小符号，四周留白；彩铅水粉平涂，略带手绘误差与纸纹；下方配手写短句和迷你图标。",
+    "when": "原图再满，或者干脆是黑白片，也能收成一枚小印记：旅行风景、街角夜市、一穗逆光的麦子。",
     "tagline": "保留原照片，把一段生活的气质收成一个温暖的绘本风小标志。",
     "look": "照片保持原样，设计部分把这张照片的生活气质收成一个像品牌图章的小标志：轮廓清楚、圆润、结构简单，可以把人的姿态、一株植物、宠物的特征、房子的轮廓或一件家常物件组合在一起。线条柔软、带手绘误差，色块平而轻，有一点水粉覆盖感、彩铅颗粒和纸纹。颜色清新温暖：奶油白、浅米、植物绿、雾蓝、灰粉、柔珊瑚、浅杏。标志很小，放在干净的空白里；旁边一个短词或小符号，用圆润、略不规则的小字。",
     "traits": ["生活气质", "绘本标识", "圆润手绘", "水粉铅笔", "小尺度留白"],
