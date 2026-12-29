@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 318｜Lived-In Mark
+# XXD Panel 318｜Coloured-Pencil Scene · Textured Flat Colour · Bakery Bag
 
 **Keeps your photo and turns the feel of everyday life in it into one small, warm picture-book style mark.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The whole landscape reads like the hand-drawn logo of a small lifestyle brand. The scene shrinks into one fuzzy little cluster, with a short phrase and tiny icon tucked underneath.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Fresh green in a black-and-white grove"><br><strong>Fresh green in a black-and-white grove</strong><br>In the birch grove image, the original photo is black and white, but olive-green grass has been added at the foot of the trees, along with a little bird in the upper right. A green sprout sits beside the short line below; it answers the grass across the lettering and neatly picks up the line “在安静的地方，也有生长。” (in quiet places, too, things grow).</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="The curved bridge leads your eye up and right"><br><strong>The curved bridge leads your eye up and right</strong><br>In the sweeping sea bridge image, the mountains, sea, bridge and trees are all tucked together, yet the scene still feels calm. The pale beige bridge is the lightest part, with a small blue-green car on its curve. Your eye lands on the car first, then follows the arc of the roadway up and to the right, all the way to the two flying birds.</td>
+  </tr>
+</table>
+
+**Steal this trick:** One prompt term is “hand-drawn imperfection”. It keeps the lines from looking too straight and the colour shapes from looking too neatly cut. First simplify the real scene into a small frameless graphic, then add that term and “coloured pencil texture”; the edges come out fuzzy.
+
+Copy this line:
+
+> Warm off-white textured paper, simplify a real scene into a small centred frameless hand-drawn symbol, with open space around it; flat fills in coloured pencil and gouache, with a little hand-drawn imperfection and paper texture; add a short handwritten phrase and a tiny icon underneath.
+
+**When to use it:** Even a crowded original photo, or a black-and-white photo, can be distilled into a little mark: a travel landscape, a night market on a street corner, or a single ear of wheat backlit by the sun.
+
+**Formerly:** Lived-In Mark<br>**Keywords:** Everyday mood · Picture-book mark · Rounded hand drawing · Gouache and pencil · Small scale, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 318 prompt.
 
-- **What it looks like:** The photo stays as it is. The design gathers the everyday mood of the photo into a small mark like a brand stamp: a clear, rounded, simple outline that can combine a person's pose, a plant, a pet's features, a house outline or a household object. Lines are soft with hand-drawn wobble, and the flat, light colour blocks carry a little gouache opacity, coloured-pencil grain and paper texture. Colours are fresh and warm: cream, light beige, plant green, mist blue, dusty pink, soft coral and apricot. The mark is small in clean whitespace, with a short word or little symbol beside it in a small, rounded, slightly irregular type.
-- **Keywords:** Everyday mood · Picture-book mark · Rounded hand drawing · Gouache and pencil · Small scale, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 318｜Lived-In Mark: keeps the photo and distils the everyday mood of its subject into one small cosy picture-book identity mark — a clear, rounded, simple outline that may combine a person's pose, a plant, a pet's features, a building outline or a household object, drawn with soft naive linework and a few warm flat colour blocks, slightly clumsy and handmade. Soft gouache, coloured-pencil texture and paper grain; a fresh, gentle lifestyle palette of warm cream, light beige, plant green, mist blue, dusty pink, soft coral and apricot; small in clean whitespace, with a short word or symbol in a small rounded, slightly irregular type like a lifestyle-magazine note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-318 or asks for a cosy lifestyle emblem, picture-book identity mark or warm hand-drawn life symbol from a photo.",
+  "skill_description": "XXD Panel 318｜Coloured-Pencil Scene: keeps the photo and distils the everyday mood of its subject into one small cosy picture-book identity mark — a clear, rounded, simple outline that may combine a person's pose, a plant, a pet's features, a building outline or a household object, drawn with soft naive linework and a few warm flat colour blocks, slightly clumsy and handmade. Soft gouache, coloured-pencil texture and paper grain; a fresh, gentle lifestyle palette of warm cream, light beige, plant green, mist blue, dusty pink, soft coral and apricot; small in clean whitespace, with a short word or symbol in a small rounded, slightly irregular type like a lifestyle-magazine note. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-318 or asks for a cosy lifestyle emblem, picture-book identity mark or warm hand-drawn life symbol from a photo.",
   "short_description": "彩铅小风景·粗纸平涂·面包房纸袋：把照片里的人、宠物、植物或物件收成一个圆润手绘、清新温暖的生活小标志",
   "zh-CN": {
     "name": "彩铅小风景·粗纸平涂·面包房纸袋",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Lived-In Mark",
+    "name": "Coloured-Pencil Scene · Textured Flat Colour · Bakery Bag",
+    "old_name": "Lived-In Mark",
+    "open": "The whole landscape reads like the hand-drawn logo of a small lifestyle brand. The scene shrinks into one fuzzy little cluster, with a short phrase and tiny icon tucked underneath.",
+    "points": [
+      {
+        "title": "Fresh green in a black-and-white grove",
+        "text": "In the birch grove image, the original photo is black and white, but olive-green grass has been added at the foot of the trees, along with a little bird in the upper right. A green sprout sits beside the short line below; it answers the grass across the lettering and neatly picks up the line “在安静的地方，也有生长。” (in quiet places, too, things grow).",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "The curved bridge leads your eye up and right",
+        "text": "In the sweeping sea bridge image, the mountains, sea, bridge and trees are all tucked together, yet the scene still feels calm. The pale beige bridge is the lightest part, with a small blue-green car on its curve. Your eye lands on the car first, then follows the arc of the roadway up and to the right, all the way to the two flying birds.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "One prompt term is “hand-drawn imperfection”. It keeps the lines from looking too straight and the colour shapes from looking too neatly cut. First simplify the real scene into a small frameless graphic, then add that term and “coloured pencil texture”; the edges come out fuzzy.",
+    "trick_prompt": "Warm off-white textured paper, simplify a real scene into a small centred frameless hand-drawn symbol, with open space around it; flat fills in coloured pencil and gouache, with a little hand-drawn imperfection and paper texture; add a short handwritten phrase and a tiny icon underneath.",
+    "when": "Even a crowded original photo, or a black-and-white photo, can be distilled into a little mark: a travel landscape, a night market on a street corner, or a single ear of wheat backlit by the sun.",
     "tagline": "Keeps your photo and turns the feel of everyday life in it into one small, warm picture-book style mark.",
     "look": "The photo stays as it is. The design gathers the everyday mood of the photo into a small mark like a brand stamp: a clear, rounded, simple outline that can combine a person's pose, a plant, a pet's features, a house outline or a household object. Lines are soft with hand-drawn wobble, and the flat, light colour blocks carry a little gouache opacity, coloured-pencil grain and paper texture. Colours are fresh and warm: cream, light beige, plant green, mist blue, dusty pink, soft coral and apricot. The mark is small in clean whitespace, with a short word or little symbol beside it in a small, rounded, slightly irregular type.",
     "traits": ["Everyday mood", "Picture-book mark", "Rounded hand drawing", "Gouache and pencil", "Small scale, wide space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "暮らしの印",
-    "tagline": "写真はそのままに、そこに写る暮らしの空気を、温かな絵本風の小さなマークにします。",
+    "name": "色鉛筆の小風景・ざら紙のベタ塗り・パン屋の紙袋",
+    "old_name": "暮らしの印",
+    "open": "風景全体が、暮らしの小さなブランドの手描きロゴのようになっています。画面はふわっとしたひとかたまりに縮まり、その下に短い言葉と小さなアイコンが添えられています。",
+    "points": [
+      {
+        "title": "白黒の森に若葉色",
+        "text": "白樺林の絵は、元の写真が白黒です。木の根元にはオリーブグリーンの草が描き足され、右上には小鳥が1羽います。下の横線のそばにも緑の芽がひとつ添えられ、文字を挟んで草と向き合っています。それが「在安静的地方，也有生长。」（静かな場所にも、育つものがある）という言葉にぴったり応えています。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "曲がる橋が視線を右上へ",
+        "text": "海にかかる曲線の橋の絵では、山、海、橋、木々がひとかたまりになっていますが、ごちゃついて見えません。淡いベージュ色の橋がいちばん明るく、カーブには青緑色の小さな車も描かれています。まず車に目がとまり、橋の弧に沿って右上へ視線が流れ、飛ぶ鳥2羽へと届きます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "プロンプトには「手描きの誤差」という言葉があります。線をまっすぐにそろえず、色面の端もきっちり合わせないための言葉です。まず実景を枠のない小さな図形にまとめ、それからこの言葉と「色鉛筆の紙目」を加えると、輪郭がふわっとします。",
+    "trick_prompt": "暖かみのある生成り色のざらついた紙を背景に、実景を中央に置いた枠のない小さな手描きシンボルにまとめ、周囲に余白を残す。色鉛筆とガッシュを使って平塗りし、手描きの誤差と紙の質感を少し加える。下に手書きの短い言葉と小さなアイコンを添える。",
+    "when": "元の写真がぎっしりしていても、白黒写真でも、小さな印のようにまとめられます。旅先の風景、街角の夜市、逆光に透ける麦の穂1本にも使えます。",
+    "tagline": "元の写真を生かし、そこにある暮らしの空気を、温かな絵本風の小さなマークにまとめます。",
     "look": "写真はそのまま残し、デザイン側は写真の暮らしの空気をブランドの判子のような小さなマークにまとめます。輪郭ははっきりと丸く、構造はシンプルで、人の姿勢、草花、ペットの特徴、家の輪郭、身近な道具などを組み合わせることもあります。線は柔らかく手描きのぶれがあり、平らで軽い色面にはガッシュの不透明感、色鉛筆の粒子、紙の質感が少し残ります。色はさわやかで温かく、クリーム、淡いベージュ、植物の緑、霧のような青、くすんだピンク、柔らかなコーラル、アプリコットです。マークは小さく、すっきりした余白に置かれ、横に丸みのある少し不揃いな小さな文字で短い語や記号を添えます。",
-    "traits": ["暮らしの空気", "絵本のマーク", "丸い手描き", "ガッシュと色鉛筆", "小さく、広い余白"],
+    "traits": ["暮らしの空気", "絵本風のマーク", "丸みのある手描き", "ガッシュと色鉛筆", "小さな図柄と余白"],
     "good": [
       "人とペット、植物、家の組み合わせ：猫を抱く人、ベランダの水やり、玄関で寝そべる犬",
       "くつろいだ日常写真：週末のピクニック、自転車で買い物、台所での料理",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "생활의 흔적",
-    "tagline": "원래 사진은 그대로 두고, 사진 속 일상의 분위기를 따뜻한 그림책풍 작은 마크로 담습니다.",
+    "name": "색연필 풍경 · 거친 결 종이 평면 채색 · 빵집 종이봉투",
+    "old_name": "생활의 흔적",
+    "open": "풍경 전체가 작은 생활용품 브랜드의 손그림 로고처럼 보여요. 그림을 보송보송한 한 덩이로 줄이고, 아래에 짧은 문구와 작은 아이콘을 덧붙였어요.",
+    "points": [
+      {
+        "title": "흑백 자작나무 숲에 더한 초록",
+        "text": "자작나무 숲 그림은 원본 사진이 흑백인데, 나무 밑동에는 올리브 그린 풀을 더하고 오른쪽 위에는 작은 새 한 마리를 그려 넣었어요. 아래쪽 가로선 옆에도 초록 새싹 하나를 그려 넣었어요. 글자를 사이에 두고 풀과 새싹이 마주 보며 '在安静的地方，也有生长。'(조용한 곳에서도 자라는 것이 있어요)라는 문구와 호응해요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "굽은 다리가 시선을 오른쪽 위로 이끌어요",
+        "text": "바다 위를 지나는 굽은 다리 그림은 산과 바다, 다리와 나무가 한데 모여 있지만 어수선하지 않아요. 연한 베이지색 다리의 도로 면이 가장 밝고, 굽은 길 위로 청록색 작은 차가 지나가요. 시선은 먼저 차에 닿고, 다리의 곡선을 따라 오른쪽 위로 미끄러지듯 움직여 두 마리 새까지 이어져요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "프롬프트의 '손그림 오차'라는 말은 선을 곧게 긋거나 색면을 반듯하게 맞추지 않게 해요. 먼저 실제 풍경을 테두리 없는 작은 그림으로 줄인 다음, 이 말과 '색연필 종이 결'을 더하면 가장자리가 보송보송해져요.",
+    "trick_prompt": "따뜻한 미색의 거친 결 종이 바탕, 실제 풍경을 가운데에 테두리 없는 작은 손그림 기호로 정리하고 사방에 여백을 둠; 색연필과 과슈 평면 채색, 약간의 손그림 오차와 종이 결; 아래에 손글씨 짧은 문구와 미니 아이콘.",
+    "when": "원본 사진이 아무리 빽빽하거나 아예 흑백이어도 작은 표식 하나처럼 정리할 수 있어요. 여행 풍경이나 골목 야시장, 역광을 받은 밀 이삭 하나에도 잘 어울려요.",
+    "tagline": "원본 사진은 그대로 두고, 한 시절의 생활 분위기를 따뜻한 그림책풍의 작은 로고로 담아내요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 사진 속 생활의 분위기를 브랜드 도장 같은 작은 마크로 모읍니다. 윤곽은 분명하고 둥글며 구조가 단순하고, 사람의 자세, 식물, 반려동물의 특징, 집의 윤곽, 생활 소품을 함께 엮기도 합니다. 선은 부드럽고 손그림의 흔들림이 있으며, 평평하고 가벼운 색면에는 과슈의 불투명함, 색연필 입자, 종이 결이 조금 남습니다. 색은 산뜻하고 따뜻하게 크림, 연베이지, 식물 초록, 안개 낀 파랑, 더스티 핑크, 부드러운 코랄, 살구색을 씁니다. 마크는 작게 깔끔한 여백에 놓이고, 옆에 둥글고 살짝 고르지 않은 작은 글씨로 짧은 단어나 기호를 붙입니다.",
-    "traits": ["생활의 분위기", "그림책 마크", "둥근 손그림", "과슈와 색연필", "작은 크기, 넓은 여백"],
+    "traits": ["생활 분위기", "그림책 로고", "둥글고 손으로 그린 느낌", "과슈 색연필", "작은 규모와 여백"],
     "good": [
       "사람과 반려동물, 식물, 집이 함께 있는 사진: 고양이를 안은 사람, 베란다에서 물 주기, 현관에 엎드린 강아지",
       "여유로운 일상 사진: 주말 피크닉, 자전거 타고 장보기, 부엌에서 요리하기",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "أثر الحياة اليومية",
-    "tagline": "يحتفظ بصورتك ويحوّل روح الحياة اليومية فيها إلى علامة صغيرة دافئة بأسلوب الكتب المصوّرة.",
+    "name": "منظر بأقلام التلوين · تلوين مسطح على ورق خشن · كيس مخبز ورقي",
+    "old_name": "أثر الحياة اليومية",
+    "open": "يبدو المشهد كله كأنه شعار مرسوم باليد لعلامة تجارية صغيرة للمستلزمات اليومية. اختُزل إلى كتلة صغيرة ذات حواف زغبية، ثم أُضيفت أسفلها عبارة قصيرة وأيقونة صغيرة.",
+    "points": [
+      {
+        "title": "خضرة جديدة في غابة بالأبيض والأسود",
+        "text": "في صورة غابة البتولا، الصورة الأصلية بالأبيض والأسود، لكن أُضيف عشب أخضر زيتوني عند أقدام الأشجار، وطائر صغير في الزاوية العليا اليمنى. وبجانب الخط الأفقي في الأسفل، أُضيف برعم أخضر صغير؛ يقابل العشب والكلمات بينهما، وكأنه يردّ على عبارة «在安静的地方，也有生长。» (حتى في الأماكن الهادئة ثمة ما ينمو).",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "الجسر المنحني يقود النظر إلى أعلى اليمين",
+        "text": "في صورة الجسر المنحني فوق البحر، تتجمع الجبال والبحر والجسر والأشجار في كتلة واحدة، ومع ذلك لا تبدو مزدحمة. جسم الجسر بلون بيج فاتح هو الأشد سطوعاً، وعلى المنحنى سيارة صغيرة زرقاء مائلة إلى الأخضر. تستقر العين أولاً على السيارة، ثم تنزلق مع قوس الطريق إلى أعلى اليمين، حتى تصل إلى طائرين محلّقين.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "في الموجّه عبارة «تفاوت الرسم اليدوي»، وهي تعني ألّا تُرسم الخطوط مستقيمة تماماً وألّا تُقصّ كتل الألوان بحواف منتظمة. ابدأ باختزال المشهد الواقعي إلى رمز صغير مرسوم باليد بلا إطار، ثم أضف هذه العبارة و«ملمس الورق الناتج عن أقلام التلوين الخشبية»؛ عندها تبدو الحواف زغبية.",
+    "trick_prompt": "خلفية من ورق بلون عاجي دافئ ذي ملمس خشن، اختزال مشهد واقعي إلى رمز صغير مرسوم باليد بلا إطار في الوسط، مع ترك فراغ حوله؛ تلوين مسطح بأقلام التلوين الخشبية والغواش، مع شيء من تفاوت الرسم اليدوي وملمس الورق؛ عبارة قصيرة بخط اليد وأيقونة مصغّرة أسفلها.",
+    "when": "حتى لو كانت الصورة الأصلية مزدحمة، أو بالأبيض والأسود تماماً، يمكن اختزالها إلى علامة صغيرة: مشهد سفر، أو سوق ليلي عند زاوية شارع، أو سنبلة قمح واحدة يضيئها الضوء من الخلف.",
+    "tagline": "يحافظ العمل على الصورة الأصلية، ويختزل أجواء الحياة اليومية فيها في علامة صغيرة دافئة بأسلوب كتب الصور.",
     "look": "تبقى الصورة كما هي، ويجمع التصميم روح الحياة اليومية في الصورة في علامة صغيرة تشبه ختم علامة تجارية: خط خارجي واضح مستدير وبنية بسيطة، قد تجمع وضعية شخص ونبتة وملامح حيوان أليف وخطوط بيت أو غرضاً منزلياً. الخطوط ناعمة فيها ارتعاش اليد، والمساحات اللونية مسطحة خفيفة فيها شيء من كثافة الغواش وحبيبات القلم الملوّن وملمس الورق. الألوان منعشة دافئة: كريمي وبيج فاتح وأخضر نباتي وأزرق ضبابي ووردي مغبرّ ومرجاني ناعم ومشمشي. العلامة صغيرة في فراغ نظيف، وبجانبها كلمة قصيرة أو رمز صغير بخط صغير مستدير غير منتظم قليلاً.",
-    "traits": ["روح الحياة اليومية", "علامة كتاب مصوّر", "رسم يدوي مستدير", "غواش وقلم ملوّن", "حجم صغير وفراغ واسع"],
+    "traits": ["أجواء الحياة اليومية", "علامة بطابع كتب الصور", "رسم يدوي مستدير", "غواش وأقلام تلوين خشبية", "مقياس صغير ومساحة سلبية"],
     "good": [
       "أشخاص مع حيوانات أليفة أو نباتات أو البيت: شخص يحمل قطة، سقي النباتات في الشرفة، كلب مستلقٍ عند الباب",
       "صور يومية مسترخية: نزهة في عطلة الأسبوع، الذهاب إلى السوق بالدراجة، الطبخ في المطبخ",
